@@ -1,0 +1,12 @@
+#ifndef FLEXISTORE_PRODUCT_QUERIES_H
+#define FLEXISTORE_PRODUCT_QUERIES_H
+
+#include "../core/ffi_types.h"
+
+extern "C" {
+    FLEXISTORE_EXPORT const char* get_all_products(int user_id);
+    FLEXISTORE_EXPORT const char* get_inventory_stats(int user_id);
+    FLEXISTORE_EXPORT const char* get_filtered_inventory(int user_id, const char* search_query, const char* category);
+}
+
+#endif // FLEXISTORE_PRODUCT_QUERIES_H
